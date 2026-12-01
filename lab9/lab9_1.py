@@ -12,10 +12,12 @@ ax.set_xlim(-17, 17)
 ax.set_ylim(-18, 13)
 
 line, = ax.plot([], [], 'r-', marker='o', markersize=2, lw=3)
+dot, = ax.plot([], [], 'ro', ms=7)
 
 def update(frame):
     line.set_data(x[:frame+1], y[:frame+1])
-    return line,
+    dot.set_data([x[frame]], [y[frame]], )
+    return line, dot
 
 ani = FuncAnimation(fig, update, frames=250, interval=30, blit = True)
 plt.show()
