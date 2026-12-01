@@ -12,6 +12,7 @@ ax.set_ylim(0, 210)
 ax.plot(x, y, alpha=0.2)
 dot, = ax.plot([], [], 'ro', ms=7)
 
+ax.grid(True, linestyle='-', alpha=0.2)
 ax.set_title("Выручка от лимонада")
 ax.set_xlabel('Цена за стакан, x')
 ax.set_ylabel('Выручка R(x)')

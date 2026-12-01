@@ -5,6 +5,7 @@ import numpy as np
 S = np.linspace(2, 8, 400)
 C = 12 / S
 S_anim = np.linspace(8, 2, 300)
+
 C_anim = 12 / S_anim
 
 fig, ax = plt.subplots(figsize=(8, 3))
