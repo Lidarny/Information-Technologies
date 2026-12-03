@@ -5,5 +5,3 @@ def gcd(a, b):
         a = temp
     else:
         return a
-
-print(gcd(10, 65))
