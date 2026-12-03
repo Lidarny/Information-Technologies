@@ -6,5 +6,3 @@ def reverse_number(n):
         n = n // 10
     else:
         return rev
-
-print(reverse_number(1337))
