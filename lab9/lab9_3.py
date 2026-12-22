@@ -2,13 +2,13 @@ import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 import numpy as np
 
-x = np.linspace(0, 20, 400)
-y = -2*x**2 + 40*x
-peak_idx = int(np.argmax(y))
+x = np.linspace(0, 11, 400)
+y = 50 * 10**(-6) * (np.e)**(-21.71*x) * np.cos(1195.03*x)
+
 
 fig, ax = plt.subplots(figsize=(8, 3))
-ax.set_xlim(0, 20)
-ax.set_ylim(0, 210)
+ax.set_xlim(0, 20*(10**(-2)))
+ax.set_ylim(-50*(10**(-6)), 50*(10**(-6)))
 ax.plot(x, y, alpha=0.2)
 dot, = ax.plot([], [], 'ro', ms=7)
 
